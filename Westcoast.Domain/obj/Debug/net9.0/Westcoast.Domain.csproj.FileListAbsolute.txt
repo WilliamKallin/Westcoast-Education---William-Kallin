@@ -1,0 +1,11 @@
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\bin\Debug\net9.0\Westcoast.Domain.deps.json
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\bin\Debug\net9.0\Westcoast.Domain.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\bin\Debug\net9.0\Westcoast.Domain.pdb
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.AssemblyInfoInputs.cache
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.AssemblyInfo.cs
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\refint\Westcoast.Domain.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\Westcoast.Domain.pdb
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Domain\obj\Debug\net9.0\ref\Westcoast.Domain.dll

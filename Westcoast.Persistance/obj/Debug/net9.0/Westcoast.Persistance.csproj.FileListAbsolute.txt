@@ -1,0 +1,15 @@
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\bin\Debug\net9.0\Westcoast.Persistance.deps.json
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\bin\Debug\net9.0\Westcoast.Persistance.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\bin\Debug\net9.0\Westcoast.Persistance.pdb
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\bin\Debug\net9.0\Westcoast.Domain.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\bin\Debug\net9.0\Westcoast.Domain.pdb
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.csproj.AssemblyReference.cache
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.AssemblyInfoInputs.cache
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.AssemblyInfo.cs
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.csproj.CoreCompileInputs.cache
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoas.4E80A4F7.Up2Date
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\refint\Westcoast.Persistance.dll
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\Westcoast.Persistance.pdb
+C:\Users\kalli\Jensen\kod\Inlämningar\Westcoast\Westcoast.Persistance\obj\Debug\net9.0\ref\Westcoast.Persistance.dll
