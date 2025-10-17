@@ -1,0 +1,47 @@
+[
+  {
+    "courseNumber": "PC-89",
+    "title": "Programmering med C#/.NET, grund ",
+    "durationWeeks": 8,
+    "startDate": "2025-08-18T00:00:00",
+    "endDate": "2025-10-17T00:00:00",
+    "responsibleTeacher": {
+      "subject": "C# och .NET",
+      "coursesResponsibleFor": [
+        "PC-89"
+      ],
+      "createdAt": "2025-10-17T16:10:14.2239314+02:00",
+      "firstName": "Michael",
+      "lastName": "Gustavsson",
+      "phone": "031-654321",
+      "socialId": "",
+      "email": "michael@westcoast.se",
+      "address": {
+        "addressLine": "",
+        "postalCode": "",
+        "city": "",
+        "country": ""
+      }
+    },
+    "students": [
+      {
+        "studentId": "ELV102",
+        "program": "Systemutveckling - Inriktning Säkerhet",
+        "enrollments": [],
+        "createdAt": "2025-10-17T16:10:14.2323218+02:00",
+        "firstName": "Max",
+        "lastName": "Verstappen",
+        "phone": "070-5096887",
+        "socialId": "970930-0101",
+        "email": "supermax@gmail.com",
+        "address": {
+          "addressLine": "",
+          "postalCode": "",
+          "city": "",
+          "country": ""
+        }
+      }
+    ],
+    "isClassroomCourse": true
+  }
+]
